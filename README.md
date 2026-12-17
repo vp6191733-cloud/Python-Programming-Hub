@@ -1,2 +1,2 @@
-# Java-Programming-Hub
-A college of my Java programs , OOPs concepts , and mini-projects built while learning Java development
+#Python-Programming-Hub
+A collection of my Python programs , Data Analysis practice , and mini-projects built while learning development.
