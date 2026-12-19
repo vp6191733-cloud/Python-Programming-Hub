@@ -1,0 +1,6 @@
+name=input("Enter your name:")
+age=input("Enter your age:")
+course=input("enter your course:")
+print("my Name is:",name)
+print("My age is:",age)
+print("My course is:",course)
